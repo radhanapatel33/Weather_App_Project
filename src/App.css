@@ -1,0 +1,51 @@
+.app {
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+  /* background: #240345; */
+  /* min-height: 100vh; */
+  /* width: 100%; */
+}
+
+.weather-container {
+  background: rgb(215, 211, 211);
+  padding: 25px;
+  width: 350px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(168, 95, 95, 0.1);
+  text-align: center;
+  height: 400px;
+}
+
+.input-box {
+  display: flex;
+  gap: 10px;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid rgb(143, 126, 126);
+}
+
+button {
+  padding: 10px 15px;
+  background: rgb(11, 146, 20);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.weather-card {
+  margin-top: 20px;
+  background: #819dd5;
+  padding: 15px;
+  border-radius: 12px;
+}
+
+.error {
+  margin-top: 10px;
+  color: red;
+}
